@@ -21,3 +21,4 @@ dependencies:
       - geojson==3.3.0
       - trimesh==4.4.3
       - exactextract==0.3.0
+      - wbgapi
